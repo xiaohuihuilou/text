@@ -1,0 +1,12 @@
+#include <stdio.h>
+
+extern int add(int a,int b);
+
+int main()
+{
+    int a = 10;
+    int b = 20;
+    printf("yes\n");
+    printf("a+b=%d",add(a,b));
+    return 0;
+}
